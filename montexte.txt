@@ -1,0 +1,25 @@
+la différence entre aws, google cloud et azure
+
+AWS
+Amazon Web Services (AWS) est le leader du marché avec la gamme la plus large et la plus mature de services cloud.
+Il est idéal pour les entreprises recherchant une infrastructure flexible, très évolutive et une palette complète d’options,
+notamment en calcul,stockage, bases de données et intelligence artificielle. Son écosystème est très riche, mais la structure
+tarifaire peut être complexe et les coûts élevés sans optimisation. AWS convient particulièrement aux grandes entreprises et
+projets nécessitant des architectures variées et robustes.
+AWS est recommandé pour sa polyvalence et sa maturité.
+
+AZURE
+Microsoft Azure se démarque par sa profonde intégration avec l’écosystème Microsoft (Windows, SQL Server, Active Directory, Office 365).
+C’est le choix privilégié pour les organisations utilisant déjà les technologies Microsoft, notamment pour les environnements hybrides
+mêlant cloud et infrastructures on-premise. Azure offre aussi une bonne gestion des identités, des options cloud hybride solides et une
+tarification avantageuse pour les détenteurs de licences Microsoft.
+Azure est recommandé pour son intégration Microsoft et ses capacités hybrides.
+
+GOOGLE CLOUD
+Google Cloud Platform (GCP) excelle dans les domaines de la gestion des données, des analyses massives et de l’intelligence artificielle
+grâce à des services comme BigQuery et Vertex AI. Il est apprécié pour ses coûts compétitifs, son interface intuitive et son engagement 
+dans l’open-source. GCP est souvent privilégié par les start-ups, équipes de data science et projets nécessitant des capacités analytiques
+avancées et un déploiement rapide.
+Google Cloud est recommandé pour ses forces en data et IA avec une tarification attractive.
+
+
